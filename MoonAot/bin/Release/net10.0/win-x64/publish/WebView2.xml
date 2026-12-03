@@ -1,0 +1,1547 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>WebView2</name>
+    </assembly>
+    <members>
+        <member name="E:WebView2.Utilities.CoreWebView2CompositionControllerEvents.NonClientRegionChanged">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController4"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2CompositionControllerEvents.DragStarting">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController5"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2CompositionControllerInteropEvents.DragStarting">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionControllerInterop3"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2ControllerEvents.RasterizationScaleChanged">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Controller3"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2EnvironmentEvents.BrowserProcessExited">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment5"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2EnvironmentEvents.ProcessInfosChanged">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment8"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.WebResourceResponseReceived">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_2"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.DOMContentLoaded">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_2"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.FrameCreated">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_4"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.DownloadStarting">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_4"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.ClientCertificateRequested">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_5"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.IsMutedChanged">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_8"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.IsDocumentPlayingAudioChanged">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_8"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.IsDefaultDownloadDialogOpenChanged">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_9"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.BasicAuthenticationRequested">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_10"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.ContextMenuRequested">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_11"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.StatusBarTextChanged">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_12"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.ServerCertificateErrorDetected">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_14"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.FaviconChanged">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_15"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.LaunchingExternalUriScheme">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_18"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.NotificationReceived">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_24"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.SaveAsUIShowing">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_25"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.SaveFileSecurityCheckStarting">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_26"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.ScreenCaptureStarting">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_27"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2Events.DedicatedWorkerCreated">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_29"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2FrameEvents.NavigationStarting">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame2"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2FrameEvents.ContentLoading">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame2"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2FrameEvents.NavigationCompleted">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame2"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2FrameEvents.DOMContentLoaded">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame2"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2FrameEvents.WebMessageReceived">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame2"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2FrameEvents.PermissionRequested">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame3"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2FrameEvents.ScreenCaptureStarting">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame6"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2FrameEvents.FrameCreated">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame7"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2FrameEvents.DedicatedWorkerCreated">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame8"/>.</remarks>
+        </member>
+        <member name="E:WebView2.Utilities.CoreWebView2ProfileEvents.Deleted">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile8"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2AcceleratorKeyPressedEventArgsExtensions.get_IsBrowserAcceleratorKeyEnabled(WebView2.ICoreWebView2AcceleratorKeyPressedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2AcceleratorKeyPressedEventArgsExtensions.&lt;G&gt;$96CB85364B6CE86516915EFE66211639.IsBrowserAcceleratorKeyEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2AcceleratorKeyPressedEventArgsExtensions.set_IsBrowserAcceleratorKeyEnabled(WebView2.ICoreWebView2AcceleratorKeyPressedEventArgs,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2AcceleratorKeyPressedEventArgsExtensions.&lt;G&gt;$96CB85364B6CE86516915EFE66211639.IsBrowserAcceleratorKeyEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2AcceleratorKeyPressedEventArgsExtensions.get_IsBrowserAcceleratorKeyEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2AcceleratorKeyPressedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2AcceleratorKeyPressedEventArgsExtensions.&lt;G&gt;$065F8D1BC696BD8CB7CCC88A74707A76.IsBrowserAcceleratorKeyEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2AcceleratorKeyPressedEventArgsExtensions.set_IsBrowserAcceleratorKeyEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2AcceleratorKeyPressedEventArgs},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2AcceleratorKeyPressedEventArgsExtensions.&lt;G&gt;$065F8D1BC696BD8CB7CCC88A74707A76.IsBrowserAcceleratorKeyEnabled"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2AcceleratorKeyPressedEventArgsExtensions.&lt;G&gt;$96CB85364B6CE86516915EFE66211639.IsBrowserAcceleratorKeyEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2AcceleratorKeyPressedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2AcceleratorKeyPressedEventArgsExtensions.&lt;G&gt;$065F8D1BC696BD8CB7CCC88A74707A76.IsBrowserAcceleratorKeyEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2AcceleratorKeyPressedEventArgs2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.CreateCoreWebView2PointerInfoFromPointerId(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionController},System.UInt32,DirectN.HWND,DirectN.D2D_MATRIX_4X4_F)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ExperimentalCompositionController4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.CreateCoreWebView2PointerInfoFromPointerId(WebView2.ICoreWebView2CompositionController,System.UInt32,DirectN.HWND,DirectN.D2D_MATRIX_4X4_F)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ExperimentalCompositionController4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.DragEnter(WebView2.ICoreWebView2CompositionController,DirectN.IDataObject,System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.DragLeave(WebView2.ICoreWebView2CompositionController,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.DragOver(WebView2.ICoreWebView2CompositionController,System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.Drop(WebView2.ICoreWebView2CompositionController,DirectN.IDataObject,System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.GetNonClientRegionAtPoint(WebView2.ICoreWebView2CompositionController,DirectN.POINT)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.QueryNonClientRegion(WebView2.ICoreWebView2CompositionController,WebView2.COREWEBVIEW2_NON_CLIENT_REGION_KIND)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.DragEnter(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionController},DirectN.IDataObject,System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.DragLeave(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionController},System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.DragOver(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionController},System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.Drop(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionController},DirectN.IDataObject,System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.GetNonClientRegionAtPoint(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionController},DirectN.POINT)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.QueryNonClientRegion(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionController},WebView2.COREWEBVIEW2_NON_CLIENT_REGION_KIND)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.get_AutomationProvider(WebView2.ICoreWebView2CompositionController)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.&lt;G&gt;$6F8960F4BC189CAB57BD09FC6AED6D74.AutomationProvider"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.get_AutomationProvider(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionController})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.&lt;G&gt;$F7190FAF196312A5CF538C358BB93A5A.AutomationProvider"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.&lt;G&gt;$6F8960F4BC189CAB57BD09FC6AED6D74.AutomationProvider">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2CompositionControllerExtensions.&lt;G&gt;$F7190FAF196312A5CF538C358BB93A5A.AutomationProvider">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionController2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerInteropExtensions.DragEnter(WebView2.ICoreWebView2CompositionControllerInterop,DirectN.IDataObject,System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionControllerInterop2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerInteropExtensions.DragLeave(WebView2.ICoreWebView2CompositionControllerInterop,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionControllerInterop2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerInteropExtensions.DragOver(WebView2.ICoreWebView2CompositionControllerInterop,System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionControllerInterop2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerInteropExtensions.Drop(WebView2.ICoreWebView2CompositionControllerInterop,DirectN.IDataObject,System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionControllerInterop2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerInteropExtensions.DragEnter(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionControllerInterop},DirectN.IDataObject,System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionControllerInterop2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerInteropExtensions.DragLeave(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionControllerInterop},System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionControllerInterop2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerInteropExtensions.DragOver(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionControllerInterop},System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionControllerInterop2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2CompositionControllerInteropExtensions.Drop(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2CompositionControllerInterop},DirectN.IDataObject,System.UInt32,DirectN.POINT,System.UInt32@,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2CompositionControllerInterop2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.get_DefaultBackgroundColor(WebView2.ICoreWebView2Controller)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.DefaultBackgroundColor"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.set_DefaultBackgroundColor(WebView2.ICoreWebView2Controller,WebView2.COREWEBVIEW2_COLOR)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.DefaultBackgroundColor"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.get_RasterizationScale(WebView2.ICoreWebView2Controller)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.RasterizationScale"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.set_RasterizationScale(WebView2.ICoreWebView2Controller,System.Double)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.RasterizationScale"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.get_ShouldDetectMonitorScaleChanges(WebView2.ICoreWebView2Controller)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.ShouldDetectMonitorScaleChanges"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.set_ShouldDetectMonitorScaleChanges(WebView2.ICoreWebView2Controller,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.ShouldDetectMonitorScaleChanges"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.get_BoundsMode(WebView2.ICoreWebView2Controller)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.BoundsMode"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.set_BoundsMode(WebView2.ICoreWebView2Controller,WebView2.COREWEBVIEW2_BOUNDS_MODE)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.BoundsMode"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.get_AllowExternalDrop(WebView2.ICoreWebView2Controller)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.AllowExternalDrop"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.set_AllowExternalDrop(WebView2.ICoreWebView2Controller,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.AllowExternalDrop"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.get_DefaultBackgroundColor(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Controller})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.DefaultBackgroundColor"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.set_DefaultBackgroundColor(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Controller},WebView2.COREWEBVIEW2_COLOR)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.DefaultBackgroundColor"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.get_RasterizationScale(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Controller})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.RasterizationScale"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.set_RasterizationScale(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Controller},System.Double)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.RasterizationScale"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.get_ShouldDetectMonitorScaleChanges(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Controller})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.ShouldDetectMonitorScaleChanges"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.set_ShouldDetectMonitorScaleChanges(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Controller},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.ShouldDetectMonitorScaleChanges"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.get_BoundsMode(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Controller})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.BoundsMode"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.set_BoundsMode(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Controller},WebView2.COREWEBVIEW2_BOUNDS_MODE)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.BoundsMode"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.get_AllowExternalDrop(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Controller})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.AllowExternalDrop"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerExtensions.set_AllowExternalDrop(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Controller},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.AllowExternalDrop"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.DefaultBackgroundColor">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Controller2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.RasterizationScale">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Controller3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.ShouldDetectMonitorScaleChanges">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Controller3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.BoundsMode">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Controller3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$2E8765A140AF16B43147F7B537CE6B4D.AllowExternalDrop">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Controller4"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.DefaultBackgroundColor">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Controller2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.RasterizationScale">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Controller3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.ShouldDetectMonitorScaleChanges">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Controller3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.BoundsMode">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Controller3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerExtensions.&lt;G&gt;$90409787784A84092159421871B3F464.AllowExternalDrop">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Controller4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.get_ScriptLocale(WebView2.ICoreWebView2ControllerOptions)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$E6B5C2062BBFA853ED8FF32A091F082E.ScriptLocale"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.set_ScriptLocale(WebView2.ICoreWebView2ControllerOptions,System.String)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$E6B5C2062BBFA853ED8FF32A091F082E.ScriptLocale"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.get_DefaultBackgroundColor(WebView2.ICoreWebView2ControllerOptions)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$E6B5C2062BBFA853ED8FF32A091F082E.DefaultBackgroundColor"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.set_DefaultBackgroundColor(WebView2.ICoreWebView2ControllerOptions,WebView2.COREWEBVIEW2_COLOR)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$E6B5C2062BBFA853ED8FF32A091F082E.DefaultBackgroundColor"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.get_AllowHostInputProcessing(WebView2.ICoreWebView2ControllerOptions)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$E6B5C2062BBFA853ED8FF32A091F082E.AllowHostInputProcessing"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.set_AllowHostInputProcessing(WebView2.ICoreWebView2ControllerOptions,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$E6B5C2062BBFA853ED8FF32A091F082E.AllowHostInputProcessing"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.get_ScriptLocale(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ControllerOptions})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$AE19B8954AF3730B0962E07EC3BBA9BF.ScriptLocale"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.set_ScriptLocale(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ControllerOptions},System.String)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$AE19B8954AF3730B0962E07EC3BBA9BF.ScriptLocale"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.get_DefaultBackgroundColor(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ControllerOptions})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$AE19B8954AF3730B0962E07EC3BBA9BF.DefaultBackgroundColor"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.set_DefaultBackgroundColor(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ControllerOptions},WebView2.COREWEBVIEW2_COLOR)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$AE19B8954AF3730B0962E07EC3BBA9BF.DefaultBackgroundColor"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.get_AllowHostInputProcessing(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ControllerOptions})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$AE19B8954AF3730B0962E07EC3BBA9BF.AllowHostInputProcessing"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.set_AllowHostInputProcessing(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ControllerOptions},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$AE19B8954AF3730B0962E07EC3BBA9BF.AllowHostInputProcessing"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$E6B5C2062BBFA853ED8FF32A091F082E.ScriptLocale">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ControllerOptions2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$E6B5C2062BBFA853ED8FF32A091F082E.DefaultBackgroundColor">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ControllerOptions3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$E6B5C2062BBFA853ED8FF32A091F082E.AllowHostInputProcessing">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ControllerOptions4"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$AE19B8954AF3730B0962E07EC3BBA9BF.ScriptLocale">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ControllerOptions2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$AE19B8954AF3730B0962E07EC3BBA9BF.DefaultBackgroundColor">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ControllerOptions3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ControllerOptionsExtensions.&lt;G&gt;$AE19B8954AF3730B0962E07EC3BBA9BF.AllowHostInputProcessing">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ControllerOptions4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2DevToolsProtocolEventReceivedEventArgsExtensions.get_SessionId(WebView2.ICoreWebView2DevToolsProtocolEventReceivedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2DevToolsProtocolEventReceivedEventArgsExtensions.&lt;G&gt;$EB511805DCE9DDBFDA752CAF0BD83399.SessionId"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2DevToolsProtocolEventReceivedEventArgsExtensions.get_SessionId(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2DevToolsProtocolEventReceivedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2DevToolsProtocolEventReceivedEventArgsExtensions.&lt;G&gt;$5D7015E8D9D09276BCB53B6A2C1625FD.SessionId"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2DevToolsProtocolEventReceivedEventArgsExtensions.&lt;G&gt;$EB511805DCE9DDBFDA752CAF0BD83399.SessionId">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2DevToolsProtocolEventReceivedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2DevToolsProtocolEventReceivedEventArgsExtensions.&lt;G&gt;$5D7015E8D9D09276BCB53B6A2C1625FD.SessionId">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2DevToolsProtocolEventReceivedEventArgs2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateObjectCollection(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment},System.Collections.Generic.IEnumerable{System.Object})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment14"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateObjectCollection(WebView2.ICoreWebView2Environment,System.Collections.Generic.IEnumerable{System.Object})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment14"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateWebResourceRequest(WebView2.ICoreWebView2Environment,System.String,System.String,System.IO.Stream,System.String)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateCoreWebView2CompositionControllerAsync(WebView2.ICoreWebView2Environment,DirectN.HWND)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateCoreWebView2PointerInfo(WebView2.ICoreWebView2Environment)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.GetAutomationProviderForWindow(WebView2.ICoreWebView2Environment,DirectN.HWND)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreatePrintSettings(WebView2.ICoreWebView2Environment)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment6"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.GetProcessInfos(WebView2.ICoreWebView2Environment)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment8"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateContextMenuItem(WebView2.ICoreWebView2Environment,System.String,System.IO.Stream,WebView2.COREWEBVIEW2_CONTEXT_MENU_ITEM_KIND)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment9"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateCoreWebView2ControllerOptions(WebView2.ICoreWebView2Environment)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment10"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateCoreWebView2ControllerWithOptionsAsync(WebView2.ICoreWebView2Environment,DirectN.HWND,WebView2.ICoreWebView2ControllerOptions)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment10"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateCoreWebView2CompositionControllerWithOptionsAsync(WebView2.ICoreWebView2Environment,DirectN.HWND,WebView2.ICoreWebView2ControllerOptions)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment10"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateSharedBuffer(WebView2.ICoreWebView2Environment,System.UInt64)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment12"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.GetProcessExtendedInfosAsync(WebView2.ICoreWebView2Environment)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment13"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateWebFileSystemFileHandle(WebView2.ICoreWebView2Environment,System.String,WebView2.COREWEBVIEW2_FILE_SYSTEM_HANDLE_PERMISSION)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment14"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateWebFileSystemDirectoryHandle(WebView2.ICoreWebView2Environment,System.String,WebView2.COREWEBVIEW2_FILE_SYSTEM_HANDLE_PERMISSION)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment14"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateFindOptions(WebView2.ICoreWebView2Environment)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment15"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateWebResourceRequest(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment},System.String,System.String,System.IO.Stream,System.String)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateCoreWebView2CompositionControllerAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment},DirectN.HWND)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateCoreWebView2PointerInfo(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.GetAutomationProviderForWindow(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment},DirectN.HWND)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreatePrintSettings(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment6"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.GetProcessInfos(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment8"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateContextMenuItem(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment},System.String,System.IO.Stream,WebView2.COREWEBVIEW2_CONTEXT_MENU_ITEM_KIND)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment9"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateCoreWebView2ControllerOptions(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment10"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateCoreWebView2ControllerWithOptionsAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment},DirectN.HWND,DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ControllerOptions})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment10"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateCoreWebView2CompositionControllerWithOptionsAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment},DirectN.HWND,DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ControllerOptions})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment10"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateSharedBuffer(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment},System.UInt64)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment12"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.GetProcessExtendedInfosAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment13"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateWebFileSystemFileHandle(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment},System.String,WebView2.COREWEBVIEW2_FILE_SYSTEM_HANDLE_PERMISSION)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment14"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateWebFileSystemDirectoryHandle(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment},System.String,WebView2.COREWEBVIEW2_FILE_SYSTEM_HANDLE_PERMISSION)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment14"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.CreateFindOptions(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment15"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.get_UserDataFolder(WebView2.ICoreWebView2Environment)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.&lt;G&gt;$B4E57D7CAC8019040FB6A8525C8FEAF3.UserDataFolder"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.get_FailureReportFolderPath(WebView2.ICoreWebView2Environment)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.&lt;G&gt;$B4E57D7CAC8019040FB6A8525C8FEAF3.FailureReportFolderPath"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.get_UserDataFolder(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.&lt;G&gt;$4B26DD79C9B11C054F3F0344B435DEDF.UserDataFolder"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.get_FailureReportFolderPath(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Environment})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.&lt;G&gt;$4B26DD79C9B11C054F3F0344B435DEDF.FailureReportFolderPath"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.&lt;G&gt;$B4E57D7CAC8019040FB6A8525C8FEAF3.UserDataFolder">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment7"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.&lt;G&gt;$B4E57D7CAC8019040FB6A8525C8FEAF3.FailureReportFolderPath">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment11"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.&lt;G&gt;$4B26DD79C9B11C054F3F0344B435DEDF.UserDataFolder">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment7"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2EnvironmentExtensions.&lt;G&gt;$4B26DD79C9B11C054F3F0344B435DEDF.FailureReportFolderPath">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Environment11"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.NavigateWithWebResourceRequest(WebView2.ICoreWebView2,WebView2.ICoreWebView2WebResourceRequest,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.TrySuspendAsync(WebView2.ICoreWebView2)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.Resume(WebView2.ICoreWebView2,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.SetVirtualHostNameToFolderMapping(WebView2.ICoreWebView2,System.String,System.String,WebView2.COREWEBVIEW2_HOST_RESOURCE_ACCESS_KIND,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.ClearVirtualHostNameToFolderMapping(WebView2.ICoreWebView2,System.String,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.OpenTaskManagerWindow(WebView2.ICoreWebView2,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_6"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.PrintToPdfAsync(WebView2.ICoreWebView2,System.String,WebView2.ICoreWebView2PrintSettings)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_7"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.OpenDefaultDownloadDialog(WebView2.ICoreWebView2,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_9"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.CloseDefaultDownloadDialog(WebView2.ICoreWebView2,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_9"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.CallDevToolsProtocolMethodForSessionAsync(WebView2.ICoreWebView2,System.String,System.String,System.String)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_11"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.ClearServerCertificateErrorActionsAsync(WebView2.ICoreWebView2)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_14"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.GetFaviconAsync(WebView2.ICoreWebView2,WebView2.COREWEBVIEW2_FAVICON_IMAGE_FORMAT)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_15"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.PrintAsync(WebView2.ICoreWebView2,WebView2.ICoreWebView2PrintSettings)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_16"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.ShowPrintUI(WebView2.ICoreWebView2,WebView2.COREWEBVIEW2_PRINT_DIALOG_KIND,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_16"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.PrintToPdfStreamAsync(WebView2.ICoreWebView2,WebView2.ICoreWebView2PrintSettings)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_16"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.PostSharedBufferToScript(WebView2.ICoreWebView2,WebView2.ICoreWebView2SharedBuffer,WebView2.COREWEBVIEW2_SHARED_BUFFER_ACCESS,System.String,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_17"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.ExecuteScriptWithResultAsync(WebView2.ICoreWebView2,System.String)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_21"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.AddWebResourceRequestedFilterWithRequestSourceKinds(WebView2.ICoreWebView2,System.String,WebView2.COREWEBVIEW2_WEB_RESOURCE_CONTEXT,WebView2.COREWEBVIEW2_WEB_RESOURCE_REQUEST_SOURCE_KINDS,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_22"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.RemoveWebResourceRequestedFilterWithRequestSourceKinds(WebView2.ICoreWebView2,System.String,WebView2.COREWEBVIEW2_WEB_RESOURCE_CONTEXT,WebView2.COREWEBVIEW2_WEB_RESOURCE_REQUEST_SOURCE_KINDS,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_22"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.PostWebMessageAsJsonWithAdditionalObjects(WebView2.ICoreWebView2,System.String,WebView2.ICoreWebView2ObjectCollectionView,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_23"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.ShowSaveAsUIAsync(WebView2.ICoreWebView2)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_25"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.NavigateWithWebResourceRequest(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2WebResourceRequest},System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.TrySuspendAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.Resume(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.SetVirtualHostNameToFolderMapping(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.String,System.String,WebView2.COREWEBVIEW2_HOST_RESOURCE_ACCESS_KIND,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.ClearVirtualHostNameToFolderMapping(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.String,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.OpenTaskManagerWindow(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_6"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.PrintToPdfAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.String,DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_7"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.OpenDefaultDownloadDialog(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_9"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.CloseDefaultDownloadDialog(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_9"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.CallDevToolsProtocolMethodForSessionAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.String,System.String,System.String)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_11"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.ClearServerCertificateErrorActionsAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_14"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.GetFaviconAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},WebView2.COREWEBVIEW2_FAVICON_IMAGE_FORMAT)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_15"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.PrintAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_16"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.ShowPrintUI(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},WebView2.COREWEBVIEW2_PRINT_DIALOG_KIND,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_16"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.PrintToPdfStreamAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_16"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.PostSharedBufferToScript(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2SharedBuffer},WebView2.COREWEBVIEW2_SHARED_BUFFER_ACCESS,System.String,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_17"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.ExecuteScriptWithResultAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.String)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_21"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.AddWebResourceRequestedFilterWithRequestSourceKinds(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.String,WebView2.COREWEBVIEW2_WEB_RESOURCE_CONTEXT,WebView2.COREWEBVIEW2_WEB_RESOURCE_REQUEST_SOURCE_KINDS,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_22"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.RemoveWebResourceRequestedFilterWithRequestSourceKinds(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.String,WebView2.COREWEBVIEW2_WEB_RESOURCE_CONTEXT,WebView2.COREWEBVIEW2_WEB_RESOURCE_REQUEST_SOURCE_KINDS,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_22"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.PostWebMessageAsJsonWithAdditionalObjects(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.String,DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ObjectCollectionView},System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_23"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.ShowSaveAsUIAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_25"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_CookieManager(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.CookieManager"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_Environment(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.Environment"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_IsSuspended(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.IsSuspended"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_IsMuted(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.IsMuted"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.set_IsMuted(WebView2.ICoreWebView2,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.IsMuted"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_IsDocumentPlayingAudio(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.IsDocumentPlayingAudio"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_IsDefaultDownloadDialogOpen(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.IsDefaultDownloadDialogOpen"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_DefaultDownloadDialogCornerAlignment(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.DefaultDownloadDialogCornerAlignment"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.set_DefaultDownloadDialogCornerAlignment(WebView2.ICoreWebView2,WebView2.COREWEBVIEW2_DEFAULT_DOWNLOAD_DIALOG_CORNER_ALIGNMENT)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.DefaultDownloadDialogCornerAlignment"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_DefaultDownloadDialogMargin(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.DefaultDownloadDialogMargin"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.set_DefaultDownloadDialogMargin(WebView2.ICoreWebView2,DirectN.POINT)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.DefaultDownloadDialogMargin"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_StatusBarText(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.StatusBarText"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_Profile(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.Profile"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_FaviconUri(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.FaviconUri"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_MemoryUsageTargetLevel(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.MemoryUsageTargetLevel"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.set_MemoryUsageTargetLevel(WebView2.ICoreWebView2,WebView2.COREWEBVIEW2_MEMORY_USAGE_TARGET_LEVEL)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.MemoryUsageTargetLevel"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_FrameId(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.FrameId"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_Find(WebView2.ICoreWebView2)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.Find"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_CookieManager(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.CookieManager"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_Environment(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.Environment"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_IsSuspended(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.IsSuspended"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_IsMuted(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.IsMuted"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.set_IsMuted(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.IsMuted"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_IsDocumentPlayingAudio(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.IsDocumentPlayingAudio"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_IsDefaultDownloadDialogOpen(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.IsDefaultDownloadDialogOpen"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_DefaultDownloadDialogCornerAlignment(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.DefaultDownloadDialogCornerAlignment"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.set_DefaultDownloadDialogCornerAlignment(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},WebView2.COREWEBVIEW2_DEFAULT_DOWNLOAD_DIALOG_CORNER_ALIGNMENT)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.DefaultDownloadDialogCornerAlignment"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_DefaultDownloadDialogMargin(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.DefaultDownloadDialogMargin"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.set_DefaultDownloadDialogMargin(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},DirectN.POINT)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.DefaultDownloadDialogMargin"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_StatusBarText(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.StatusBarText"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_Profile(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.Profile"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_FaviconUri(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.FaviconUri"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_MemoryUsageTargetLevel(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.MemoryUsageTargetLevel"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.set_MemoryUsageTargetLevel(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2},WebView2.COREWEBVIEW2_MEMORY_USAGE_TARGET_LEVEL)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.MemoryUsageTargetLevel"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_FrameId(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.FrameId"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2Extensions.get_Find(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.Find"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.CookieManager">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.Environment">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.IsSuspended">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.IsMuted">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_8"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.IsDocumentPlayingAudio">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_8"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.IsDefaultDownloadDialogOpen">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.DefaultDownloadDialogCornerAlignment">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.DefaultDownloadDialogMargin">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.StatusBarText">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_12"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.Profile">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_13"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.FaviconUri">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_15"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.MemoryUsageTargetLevel">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_19"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.FrameId">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_20"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$9E059059BD39F2C9AA10089B9E72DCB9.Find">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_28"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.CookieManager">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.Environment">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.IsSuspended">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.IsMuted">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_8"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.IsDocumentPlayingAudio">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_8"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.IsDefaultDownloadDialogOpen">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.DefaultDownloadDialogCornerAlignment">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.DefaultDownloadDialogMargin">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.StatusBarText">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_12"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.Profile">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_13"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.FaviconUri">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_15"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.MemoryUsageTargetLevel">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_19"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.FrameId">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_20"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2Extensions.&lt;G&gt;$87BDC4AEFB33E14D9D1FE1A9F4D3B778.Find">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2_28"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameExtensions.ExecuteScriptAsync(WebView2.ICoreWebView2Frame,System.String)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameExtensions.PostWebMessageAsJson(WebView2.ICoreWebView2Frame,System.String,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameExtensions.PostWebMessageAsString(WebView2.ICoreWebView2Frame,System.String,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameExtensions.PostSharedBufferToScript(WebView2.ICoreWebView2Frame,WebView2.ICoreWebView2SharedBuffer,WebView2.COREWEBVIEW2_SHARED_BUFFER_ACCESS,System.String,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameExtensions.ExecuteScriptAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Frame},System.String)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameExtensions.PostWebMessageAsJson(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Frame},System.String,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameExtensions.PostWebMessageAsString(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Frame},System.String,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameExtensions.PostSharedBufferToScript(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Frame},DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2SharedBuffer},WebView2.COREWEBVIEW2_SHARED_BUFFER_ACCESS,System.String,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameExtensions.get_FrameId(WebView2.ICoreWebView2Frame)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2FrameExtensions.&lt;G&gt;$115F7101905B4656E973ADF789B318C3.FrameId"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameExtensions.get_FrameId(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Frame})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2FrameExtensions.&lt;G&gt;$741830158E431AC22479475A47163620.FrameId"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2FrameExtensions.&lt;G&gt;$115F7101905B4656E973ADF789B318C3.FrameId">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame5"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2FrameExtensions.&lt;G&gt;$741830158E431AC22479475A47163620.FrameId">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Frame5"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.get_ParentFrameInfo(WebView2.ICoreWebView2FrameInfo)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$11D1E71602DFCDF3DD2AAED0830E35A5.ParentFrameInfo"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.get_FrameId(WebView2.ICoreWebView2FrameInfo)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$11D1E71602DFCDF3DD2AAED0830E35A5.FrameId"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.get_FrameKind(WebView2.ICoreWebView2FrameInfo)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$11D1E71602DFCDF3DD2AAED0830E35A5.FrameKind"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.get_ParentFrameInfo(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2FrameInfo})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$A127951B4636015FF152912C5AC2FB31.ParentFrameInfo"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.get_FrameId(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2FrameInfo})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$A127951B4636015FF152912C5AC2FB31.FrameId"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.get_FrameKind(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2FrameInfo})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$A127951B4636015FF152912C5AC2FB31.FrameKind"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$11D1E71602DFCDF3DD2AAED0830E35A5.ParentFrameInfo">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2FrameInfo2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$11D1E71602DFCDF3DD2AAED0830E35A5.FrameId">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2FrameInfo2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$11D1E71602DFCDF3DD2AAED0830E35A5.FrameKind">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2FrameInfo2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$A127951B4636015FF152912C5AC2FB31.ParentFrameInfo">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2FrameInfo2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$A127951B4636015FF152912C5AC2FB31.FrameId">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2FrameInfo2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2FrameInfoExtensions.&lt;G&gt;$A127951B4636015FF152912C5AC2FB31.FrameKind">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2FrameInfo2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NavigationCompletedEventArgsExtensions.get_HttpStatusCode(WebView2.ICoreWebView2NavigationCompletedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NavigationCompletedEventArgsExtensions.&lt;G&gt;$90004C2CB26A7EC9459CC8E30CC6021C.HttpStatusCode"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NavigationCompletedEventArgsExtensions.get_HttpStatusCode(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2NavigationCompletedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NavigationCompletedEventArgsExtensions.&lt;G&gt;$DE73F559F47FA28A2A6646F105DC94A8.HttpStatusCode"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2NavigationCompletedEventArgsExtensions.&lt;G&gt;$90004C2CB26A7EC9459CC8E30CC6021C.HttpStatusCode">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2NavigationCompletedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2NavigationCompletedEventArgsExtensions.&lt;G&gt;$DE73F559F47FA28A2A6646F105DC94A8.HttpStatusCode">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2NavigationCompletedEventArgs2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.get_AdditionalAllowedFrameAncestors(WebView2.ICoreWebView2NavigationStartingEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.&lt;G&gt;$B010D08408E1F6E740E70C4AFEB0733A.AdditionalAllowedFrameAncestors"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.set_AdditionalAllowedFrameAncestors(WebView2.ICoreWebView2NavigationStartingEventArgs,System.String)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.&lt;G&gt;$B010D08408E1F6E740E70C4AFEB0733A.AdditionalAllowedFrameAncestors"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.get_NavigationKind(WebView2.ICoreWebView2NavigationStartingEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.&lt;G&gt;$B010D08408E1F6E740E70C4AFEB0733A.NavigationKind"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.get_AdditionalAllowedFrameAncestors(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2NavigationStartingEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.&lt;G&gt;$4C1A252E10A35F5827755F0647B3F3BF.AdditionalAllowedFrameAncestors"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.set_AdditionalAllowedFrameAncestors(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2NavigationStartingEventArgs},System.String)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.&lt;G&gt;$4C1A252E10A35F5827755F0647B3F3BF.AdditionalAllowedFrameAncestors"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.get_NavigationKind(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2NavigationStartingEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.&lt;G&gt;$4C1A252E10A35F5827755F0647B3F3BF.NavigationKind"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.&lt;G&gt;$B010D08408E1F6E740E70C4AFEB0733A.AdditionalAllowedFrameAncestors">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2NavigationStartingEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.&lt;G&gt;$B010D08408E1F6E740E70C4AFEB0733A.NavigationKind">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2NavigationStartingEventArgs3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.&lt;G&gt;$4C1A252E10A35F5827755F0647B3F3BF.AdditionalAllowedFrameAncestors">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2NavigationStartingEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2NavigationStartingEventArgsExtensions.&lt;G&gt;$4C1A252E10A35F5827755F0647B3F3BF.NavigationKind">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2NavigationStartingEventArgs3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.get_Name(WebView2.ICoreWebView2NewWindowRequestedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.&lt;G&gt;$D7126766E32AB0038D4284466F06873D.Name"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.get_OriginalSourceFrameInfo(WebView2.ICoreWebView2NewWindowRequestedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.&lt;G&gt;$D7126766E32AB0038D4284466F06873D.OriginalSourceFrameInfo"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.get_Name(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2NewWindowRequestedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.&lt;G&gt;$E5EECA5B53759E1DC9B04AAC46171BF5.Name"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.get_OriginalSourceFrameInfo(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2NewWindowRequestedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.&lt;G&gt;$E5EECA5B53759E1DC9B04AAC46171BF5.OriginalSourceFrameInfo"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.&lt;G&gt;$D7126766E32AB0038D4284466F06873D.Name">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2NewWindowRequestedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.&lt;G&gt;$D7126766E32AB0038D4284466F06873D.OriginalSourceFrameInfo">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2NewWindowRequestedEventArgs3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.&lt;G&gt;$E5EECA5B53759E1DC9B04AAC46171BF5.Name">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2NewWindowRequestedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2NewWindowRequestedEventArgsExtensions.&lt;G&gt;$E5EECA5B53759E1DC9B04AAC46171BF5.OriginalSourceFrameInfo">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2NewWindowRequestedEventArgs3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ObjectCollectionViewExtensions.RemoveValueAtIndex(WebView2.ICoreWebView2ObjectCollectionView,System.UInt32,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ObjectCollection"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ObjectCollectionViewExtensions.InsertValueAtIndex(WebView2.ICoreWebView2ObjectCollectionView,System.UInt32,System.Object,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ObjectCollection"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ObjectCollectionViewExtensions.RemoveValueAtIndex(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ObjectCollectionView},System.UInt32,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ObjectCollection"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ObjectCollectionViewExtensions.InsertValueAtIndex(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ObjectCollectionView},System.UInt32,System.Object,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ObjectCollection"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.get_Handled(WebView2.ICoreWebView2PermissionRequestedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$C3C7C0ADEB86B2742F36B92212C70E57.Handled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.set_Handled(WebView2.ICoreWebView2PermissionRequestedEventArgs,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$C3C7C0ADEB86B2742F36B92212C70E57.Handled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.get_SavesInProfile(WebView2.ICoreWebView2PermissionRequestedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$C3C7C0ADEB86B2742F36B92212C70E57.SavesInProfile"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.set_SavesInProfile(WebView2.ICoreWebView2PermissionRequestedEventArgs,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$C3C7C0ADEB86B2742F36B92212C70E57.SavesInProfile"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.get_Handled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PermissionRequestedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$DBBB6ED3B07D72EDAF9CAC468CAF1BD0.Handled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.set_Handled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PermissionRequestedEventArgs},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$DBBB6ED3B07D72EDAF9CAC468CAF1BD0.Handled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.get_SavesInProfile(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PermissionRequestedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$DBBB6ED3B07D72EDAF9CAC468CAF1BD0.SavesInProfile"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.set_SavesInProfile(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PermissionRequestedEventArgs},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$DBBB6ED3B07D72EDAF9CAC468CAF1BD0.SavesInProfile"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$C3C7C0ADEB86B2742F36B92212C70E57.Handled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PermissionRequestedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$C3C7C0ADEB86B2742F36B92212C70E57.SavesInProfile">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PermissionRequestedEventArgs3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$DBBB6ED3B07D72EDAF9CAC468CAF1BD0.Handled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PermissionRequestedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PermissionRequestedEventArgsExtensions.&lt;G&gt;$DBBB6ED3B07D72EDAF9CAC468CAF1BD0.SavesInProfile">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PermissionRequestedEventArgs3"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_PageRanges(WebView2.ICoreWebView2PrintSettings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.PageRanges"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_PageRanges(WebView2.ICoreWebView2PrintSettings,System.String)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.PageRanges"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_PagesPerSide(WebView2.ICoreWebView2PrintSettings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.PagesPerSide"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_PagesPerSide(WebView2.ICoreWebView2PrintSettings,System.Int32)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.PagesPerSide"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_Copies(WebView2.ICoreWebView2PrintSettings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.Copies"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_Copies(WebView2.ICoreWebView2PrintSettings,System.Int32)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.Copies"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_Collation(WebView2.ICoreWebView2PrintSettings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.Collation"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_Collation(WebView2.ICoreWebView2PrintSettings,WebView2.COREWEBVIEW2_PRINT_COLLATION)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.Collation"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_ColorMode(WebView2.ICoreWebView2PrintSettings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.ColorMode"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_ColorMode(WebView2.ICoreWebView2PrintSettings,WebView2.COREWEBVIEW2_PRINT_COLOR_MODE)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.ColorMode"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_Duplex(WebView2.ICoreWebView2PrintSettings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.Duplex"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_Duplex(WebView2.ICoreWebView2PrintSettings,WebView2.COREWEBVIEW2_PRINT_DUPLEX)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.Duplex"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_MediaSize(WebView2.ICoreWebView2PrintSettings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.MediaSize"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_MediaSize(WebView2.ICoreWebView2PrintSettings,WebView2.COREWEBVIEW2_PRINT_MEDIA_SIZE)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.MediaSize"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_PrinterName(WebView2.ICoreWebView2PrintSettings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.PrinterName"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_PrinterName(WebView2.ICoreWebView2PrintSettings,System.String)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.PrinterName"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_PageRanges(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.PageRanges"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_PageRanges(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings},System.String)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.PageRanges"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_PagesPerSide(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.PagesPerSide"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_PagesPerSide(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings},System.Int32)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.PagesPerSide"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_Copies(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.Copies"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_Copies(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings},System.Int32)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.Copies"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_Collation(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.Collation"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_Collation(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings},WebView2.COREWEBVIEW2_PRINT_COLLATION)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.Collation"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_ColorMode(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.ColorMode"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_ColorMode(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings},WebView2.COREWEBVIEW2_PRINT_COLOR_MODE)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.ColorMode"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_Duplex(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.Duplex"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_Duplex(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings},WebView2.COREWEBVIEW2_PRINT_DUPLEX)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.Duplex"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_MediaSize(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.MediaSize"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_MediaSize(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings},WebView2.COREWEBVIEW2_PRINT_MEDIA_SIZE)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.MediaSize"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.get_PrinterName(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.PrinterName"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.set_PrinterName(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2PrintSettings},System.String)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.PrinterName"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.PageRanges">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.PagesPerSide">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.Copies">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.Collation">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.ColorMode">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.Duplex">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.MediaSize">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$12F0BAC18B7269D383388762965ADC4D.PrinterName">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.PageRanges">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.PagesPerSide">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.Copies">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.Collation">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.ColorMode">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.Duplex">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.MediaSize">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2PrintSettingsExtensions.&lt;G&gt;$3D71049851D2261B70D8AE597BE664F6.PrinterName">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2PrintSettings2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_Reason(WebView2.ICoreWebView2ProcessFailedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.Reason"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_ExitCode(WebView2.ICoreWebView2ProcessFailedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.ExitCode"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_ProcessDescription(WebView2.ICoreWebView2ProcessFailedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.ProcessDescription"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_FrameInfosForFailedProcess(WebView2.ICoreWebView2ProcessFailedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.FrameInfosForFailedProcess"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_FailureSourceModulePath(WebView2.ICoreWebView2ProcessFailedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.FailureSourceModulePath"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_CrashReport(WebView2.ICoreWebView2ProcessFailedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.CrashReport"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_Reason(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ProcessFailedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.Reason"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_ExitCode(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ProcessFailedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.ExitCode"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_ProcessDescription(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ProcessFailedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.ProcessDescription"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_FrameInfosForFailedProcess(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ProcessFailedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.FrameInfosForFailedProcess"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_FailureSourceModulePath(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ProcessFailedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.FailureSourceModulePath"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.get_CrashReport(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2ProcessFailedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.CrashReport"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.Reason">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.ExitCode">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.ProcessDescription">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.FrameInfosForFailedProcess">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.FailureSourceModulePath">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$9217FA2CAD1688070DF7B88E1FA00C1A.CrashReport">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs4"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.Reason">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.ExitCode">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.ProcessDescription">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.FrameInfosForFailedProcess">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.FailureSourceModulePath">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProcessFailedEventArgsExtensions.&lt;G&gt;$6AF7C9CAEDF8425E42CF135EDB5781C9.CrashReport">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2ProcessFailedEventArgs4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.ClearBrowsingDataAsync(WebView2.ICoreWebView2Profile,WebView2.COREWEBVIEW2_BROWSING_DATA_KINDS)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.ClearBrowsingDataInTimeRangeAsync(WebView2.ICoreWebView2Profile,WebView2.COREWEBVIEW2_BROWSING_DATA_KINDS,System.Double,System.Double)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.ClearBrowsingDataAllAsync(WebView2.ICoreWebView2Profile)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.SetPermissionStateAsync(WebView2.ICoreWebView2Profile,WebView2.COREWEBVIEW2_PERMISSION_KIND,System.String,WebView2.COREWEBVIEW2_PERMISSION_STATE)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.GetNonDefaultPermissionSettingsAsync(WebView2.ICoreWebView2Profile)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.AddBrowserExtensionAsync(WebView2.ICoreWebView2Profile,System.String)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile7"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.GetBrowserExtensionsAsync(WebView2.ICoreWebView2Profile)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile7"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.Delete(WebView2.ICoreWebView2Profile,System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile8"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.ClearBrowsingDataAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile},WebView2.COREWEBVIEW2_BROWSING_DATA_KINDS)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.ClearBrowsingDataInTimeRangeAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile},WebView2.COREWEBVIEW2_BROWSING_DATA_KINDS,System.Double,System.Double)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.ClearBrowsingDataAllAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.SetPermissionStateAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile},WebView2.COREWEBVIEW2_PERMISSION_KIND,System.String,WebView2.COREWEBVIEW2_PERMISSION_STATE)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.GetNonDefaultPermissionSettingsAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile4"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.AddBrowserExtensionAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile},System.String)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile7"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.GetBrowserExtensionsAsync(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile})">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile7"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.Delete(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile},System.Boolean)">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile8"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_PreferredTrackingPreventionLevel(WebView2.ICoreWebView2Profile)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.PreferredTrackingPreventionLevel"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.set_PreferredTrackingPreventionLevel(WebView2.ICoreWebView2Profile,WebView2.COREWEBVIEW2_TRACKING_PREVENTION_LEVEL)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.PreferredTrackingPreventionLevel"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_CookieManager(WebView2.ICoreWebView2Profile)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.CookieManager"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_IsPasswordAutosaveEnabled(WebView2.ICoreWebView2Profile)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.IsPasswordAutosaveEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.set_IsPasswordAutosaveEnabled(WebView2.ICoreWebView2Profile,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.IsPasswordAutosaveEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_IsGeneralAutofillEnabled(WebView2.ICoreWebView2Profile)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.IsGeneralAutofillEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.set_IsGeneralAutofillEnabled(WebView2.ICoreWebView2Profile,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.IsGeneralAutofillEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_AreWebViewScriptApisEnabledForServiceWorkers(WebView2.ICoreWebView2Profile)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.AreWebViewScriptApisEnabledForServiceWorkers"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.set_AreWebViewScriptApisEnabledForServiceWorkers(WebView2.ICoreWebView2Profile,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.AreWebViewScriptApisEnabledForServiceWorkers"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_ServiceWorkerManager(WebView2.ICoreWebView2Profile)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.ServiceWorkerManager"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_SharedWorkerManager(WebView2.ICoreWebView2Profile)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.SharedWorkerManager"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_PreferredTrackingPreventionLevel(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.PreferredTrackingPreventionLevel"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.set_PreferredTrackingPreventionLevel(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile},WebView2.COREWEBVIEW2_TRACKING_PREVENTION_LEVEL)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.PreferredTrackingPreventionLevel"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_CookieManager(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.CookieManager"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_IsPasswordAutosaveEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.IsPasswordAutosaveEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.set_IsPasswordAutosaveEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.IsPasswordAutosaveEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_IsGeneralAutofillEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.IsGeneralAutofillEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.set_IsGeneralAutofillEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.IsGeneralAutofillEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_AreWebViewScriptApisEnabledForServiceWorkers(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.AreWebViewScriptApisEnabledForServiceWorkers"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.set_AreWebViewScriptApisEnabledForServiceWorkers(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.AreWebViewScriptApisEnabledForServiceWorkers"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_ServiceWorkerManager(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.ServiceWorkerManager"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2ProfileExtensions.get_SharedWorkerManager(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Profile})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.SharedWorkerManager"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.PreferredTrackingPreventionLevel">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.CookieManager">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile5"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.IsPasswordAutosaveEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile6"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.IsGeneralAutofillEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile6"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.AreWebViewScriptApisEnabledForServiceWorkers">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.ServiceWorkerManager">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$65238B1222296CE1460E0B11B37C4C60.SharedWorkerManager">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.PreferredTrackingPreventionLevel">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.CookieManager">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile5"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.IsPasswordAutosaveEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile6"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.IsGeneralAutofillEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile6"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.AreWebViewScriptApisEnabledForServiceWorkers">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.ServiceWorkerManager">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2ProfileExtensions.&lt;G&gt;$37328DFBB36265A3EE67AD86B5BAA036.SharedWorkerManager">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Profile9"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_UserAgent(WebView2.ICoreWebView2Settings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.UserAgent"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_UserAgent(WebView2.ICoreWebView2Settings,System.String)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.UserAgent"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_AreBrowserAcceleratorKeysEnabled(WebView2.ICoreWebView2Settings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.AreBrowserAcceleratorKeysEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_AreBrowserAcceleratorKeysEnabled(WebView2.ICoreWebView2Settings,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.AreBrowserAcceleratorKeysEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsPasswordAutosaveEnabled(WebView2.ICoreWebView2Settings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsPasswordAutosaveEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsPasswordAutosaveEnabled(WebView2.ICoreWebView2Settings,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsPasswordAutosaveEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsGeneralAutofillEnabled(WebView2.ICoreWebView2Settings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsGeneralAutofillEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsGeneralAutofillEnabled(WebView2.ICoreWebView2Settings,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsGeneralAutofillEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsPinchZoomEnabled(WebView2.ICoreWebView2Settings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsPinchZoomEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsPinchZoomEnabled(WebView2.ICoreWebView2Settings,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsPinchZoomEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsSwipeNavigationEnabled(WebView2.ICoreWebView2Settings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsSwipeNavigationEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsSwipeNavigationEnabled(WebView2.ICoreWebView2Settings,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsSwipeNavigationEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_HiddenPdfToolbarItems(WebView2.ICoreWebView2Settings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.HiddenPdfToolbarItems"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_HiddenPdfToolbarItems(WebView2.ICoreWebView2Settings,WebView2.COREWEBVIEW2_PDF_TOOLBAR_ITEMS)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.HiddenPdfToolbarItems"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsReputationCheckingRequired(WebView2.ICoreWebView2Settings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsReputationCheckingRequired"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsReputationCheckingRequired(WebView2.ICoreWebView2Settings,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsReputationCheckingRequired"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsNonClientRegionSupportEnabled(WebView2.ICoreWebView2Settings)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsNonClientRegionSupportEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsNonClientRegionSupportEnabled(WebView2.ICoreWebView2Settings,System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsNonClientRegionSupportEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_UserAgent(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.UserAgent"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_UserAgent(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings},System.String)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.UserAgent"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_AreBrowserAcceleratorKeysEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.AreBrowserAcceleratorKeysEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_AreBrowserAcceleratorKeysEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.AreBrowserAcceleratorKeysEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsPasswordAutosaveEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsPasswordAutosaveEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsPasswordAutosaveEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsPasswordAutosaveEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsGeneralAutofillEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsGeneralAutofillEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsGeneralAutofillEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsGeneralAutofillEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsPinchZoomEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsPinchZoomEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsPinchZoomEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsPinchZoomEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsSwipeNavigationEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsSwipeNavigationEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsSwipeNavigationEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsSwipeNavigationEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_HiddenPdfToolbarItems(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.HiddenPdfToolbarItems"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_HiddenPdfToolbarItems(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings},WebView2.COREWEBVIEW2_PDF_TOOLBAR_ITEMS)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.HiddenPdfToolbarItems"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsReputationCheckingRequired(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsReputationCheckingRequired"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsReputationCheckingRequired(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsReputationCheckingRequired"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.get_IsNonClientRegionSupportEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsNonClientRegionSupportEnabled"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2SettingsExtensions.set_IsNonClientRegionSupportEnabled(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2Settings},System.Boolean)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsNonClientRegionSupportEnabled"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.UserAgent">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.AreBrowserAcceleratorKeysEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsPasswordAutosaveEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings4"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsGeneralAutofillEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings4"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsPinchZoomEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings5"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsSwipeNavigationEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings6"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.HiddenPdfToolbarItems">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings7"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsReputationCheckingRequired">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings8"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$F3ADEF6F9E69DA00F71ED469BB3BB30B.IsNonClientRegionSupportEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings9"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.UserAgent">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.AreBrowserAcceleratorKeysEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings3"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsPasswordAutosaveEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings4"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsGeneralAutofillEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings4"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsPinchZoomEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings5"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsSwipeNavigationEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings6"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.HiddenPdfToolbarItems">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings7"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsReputationCheckingRequired">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings8"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2SettingsExtensions.&lt;G&gt;$8BD8FB15E75A4CD9DF6213A4529D8E4F.IsNonClientRegionSupportEnabled">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2Settings9"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2WebMessageReceivedEventArgsExtensions.get_AdditionalObjects(WebView2.ICoreWebView2WebMessageReceivedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2WebMessageReceivedEventArgsExtensions.&lt;G&gt;$552BF38E4D77FCD3EB1629ADCB7D9BE6.AdditionalObjects"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2WebMessageReceivedEventArgsExtensions.get_AdditionalObjects(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2WebMessageReceivedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2WebMessageReceivedEventArgsExtensions.&lt;G&gt;$6B038839295BF4FDCAAAD2909CC47488.AdditionalObjects"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2WebMessageReceivedEventArgsExtensions.&lt;G&gt;$552BF38E4D77FCD3EB1629ADCB7D9BE6.AdditionalObjects">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2WebMessageReceivedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2WebMessageReceivedEventArgsExtensions.&lt;G&gt;$6B038839295BF4FDCAAAD2909CC47488.AdditionalObjects">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2WebMessageReceivedEventArgs2"/>.</remarks>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2WebResourceRequestedEventArgsExtensions.get_RequestedSourceKind(WebView2.ICoreWebView2WebResourceRequestedEventArgs)">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2WebResourceRequestedEventArgsExtensions.&lt;G&gt;$94103712D2FC9D6285B69A8337F97822.RequestedSourceKind"/>
+        </member>
+        <member name="M:WebView2.Utilities.ICoreWebView2WebResourceRequestedEventArgsExtensions.get_RequestedSourceKind(DirectN.Extensions.Com.IComObject{WebView2.ICoreWebView2WebResourceRequestedEventArgs})">
+            <inheritdoc cref="P:WebView2.Utilities.ICoreWebView2WebResourceRequestedEventArgsExtensions.&lt;G&gt;$A8F05E736CC815E05F40999A59C40734.RequestedSourceKind"/>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2WebResourceRequestedEventArgsExtensions.&lt;G&gt;$94103712D2FC9D6285B69A8337F97822.RequestedSourceKind">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2WebResourceRequestedEventArgs2"/>.</remarks>
+        </member>
+        <member name="P:WebView2.Utilities.ICoreWebView2WebResourceRequestedEventArgsExtensions.&lt;G&gt;$A8F05E736CC815E05F40999A59C40734.RequestedSourceKind">
+            <remarks>Requires <see cref="T:WebView2.ICoreWebView2WebResourceRequestedEventArgs2"/>.</remarks>
+        </member>
+    </members>
+</doc>

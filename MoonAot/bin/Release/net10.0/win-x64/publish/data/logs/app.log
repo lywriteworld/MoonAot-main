@@ -1,0 +1,41 @@
+﻿2026-11-19 23:15:19.671 [WARN] 补列失败 media_progress.scale: SQLite Error 1: 'no such table: media_progress'.
+2026-11-19 23:15:19.678 [WARN] 补列失败 media_progress.rotation: SQLite Error 1: 'no such table: media_progress'.
+2026-11-19 23:15:19.679 [WARN] 补列失败 macros.group_name: SQLite Error 1: 'no such table: macros'.
+2026-11-19 23:15:19.680 [INFO] 数据目录: C:\Users\lywri\WorkBuddy\2026-11-12-23-34-20\MoonAot-main\MoonAot\bin\Release\net10.0\win-x64\publish\data
+2026-11-19 23:15:19.683 [INFO] SQLite 就绪: 0 本，版本 1
+2026-11-19 23:15:19.691 [INFO] HTTP 服务已启动: http://127.0.0.1:14434
+2026-11-19 23:16:25.264 [WARN] 补列失败 media_progress.scale: SQLite Error 1: 'no such table: media_progress'.
+2026-11-19 23:16:25.267 [WARN] 补列失败 media_progress.rotation: SQLite Error 1: 'no such table: media_progress'.
+2026-11-19 23:16:25.267 [WARN] 补列失败 macros.group_name: SQLite Error 1: 'no such table: macros'.
+2026-11-19 23:16:25.267 [INFO] 数据目录: C:\Users\lywri\WorkBuddy\2026-11-12-23-34-20\MoonAot-main\MoonAot\bin\Release\net10.0\win-x64\publish\data
+2026-11-19 23:16:25.269 [INFO] SQLite 就绪: 0 本，版本 1
+2026-11-19 23:16:25.274 [INFO] HTTP 服务已启动: http://127.0.0.1:8791
+2026-11-19 23:16:43.595 [INFO] [DIAG] resize=0 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=747 h=574
+2026-11-19 23:16:45.915 [INFO] 导入补齐封面：处理 49 本，生成 49 本封面
+2026-11-19 23:43:09.683 [WARN] 补列失败 media_progress.scale: SQLite Error 1: 'no such table: media_progress'.
+2026-11-19 23:43:09.699 [WARN] 补列失败 media_progress.rotation: SQLite Error 1: 'no such table: media_progress'.
+2026-11-19 23:43:09.700 [WARN] 补列失败 macros.group_name: SQLite Error 1: 'no such table: macros'.
+2026-11-19 23:43:09.701 [INFO] 数据目录: C:\Users\lywri\WorkBuddy\2026-11-12-23-34-20\MoonAot-main\MoonAot\bin\Release\net10.0\win-x64\publish\data
+2026-11-19 23:43:09.711 [INFO] SQLite 就绪: 49 本，版本 54
+2026-11-19 23:43:09.720 [INFO] HTTP 服务已启动: http://127.0.0.1:53408
+2026-11-19 23:46:41.186 [WARN] 补列失败 media_progress.scale: SQLite Error 1: 'no such table: media_progress'.
+2026-11-19 23:46:41.189 [WARN] 补列失败 media_progress.rotation: SQLite Error 1: 'no such table: media_progress'.
+2026-11-19 23:46:41.189 [WARN] 补列失败 macros.group_name: SQLite Error 1: 'no such table: macros'.
+2026-11-19 23:46:41.189 [INFO] 数据目录: C:\Users\lywri\WorkBuddy\2026-11-12-23-34-20\MoonAot-main\MoonAot\bin\Release\net10.0\win-x64\publish\data
+2026-11-19 23:46:41.191 [INFO] SQLite 就绪: 49 本，版本 54
+2026-11-19 23:46:41.197 [INFO] HTTP 服务已启动: http://127.0.0.1:62347
+2026-11-19 23:46:45.884 [INFO] [DIAG] resize=0 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=732 h=536
+2026-11-19 23:46:48.383 [INFO] [DIAG] resize=2 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=996
+2026-11-19 23:46:50.893 [INFO] [DIAG] resize=5 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=996
+2026-11-19 23:46:53.387 [INFO] [DIAG] resize=13 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=996
+2026-11-19 23:46:55.879 [INFO] [DIAG] resize=18 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=996
+2026-11-19 23:47:04.026 [INFO] [DIAG] resize=0 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=996
+2026-11-19 23:47:06.525 [INFO] [DIAG] resize=2 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=1067
+2026-11-19 23:47:09.022 [INFO] [DIAG] resize=2 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=1067
+2026-11-19 23:47:14.702 [INFO] [DIAG] resize=0 viewInit=0 layoutOpen=0 zoomWrites=0 wheel=0 scroll=0 w=1707 h=996
+2026-11-19 23:47:17.253 [INFO] [DIAG] resize=0 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=996
+2026-11-19 23:47:19.710 [INFO] [DIAG] resize=0 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=996
+2026-11-19 23:47:22.203 [INFO] [DIAG] resize=0 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=996
+2026-11-19 23:47:24.700 [INFO] [DIAG] resize=0 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=996
+2026-11-19 23:47:29.907 [INFO] [DIAG] resize=0 viewInit=1 layoutOpen=1 zoomWrites=1 wheel=0 scroll=0 w=1707 h=996
+2026-11-20 17:26:34.173 [INFO] 数据已落盘（SQLite checkpoint）
