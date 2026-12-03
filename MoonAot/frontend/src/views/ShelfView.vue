@@ -1,0 +1,858 @@
+<script setup lang="ts">
+defineOptions({ name: 'ShelfView' })
+
+import { computed, onActivated, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
+import {
+  ArrowDown, ArrowUp, ArrowUpDown, Dices, ImagePlus,
+  Images, Layers3, LibraryBig, ListChecks, Pencil, Plus, RefreshCw, Search, SlidersHorizontal, Trash2, UploadCloud, X,
+} from 'lucide-vue-next'
+import { NButton, NInput, NPopover, NSelect, NTooltip } from 'naive-ui'
+import PageHeader from '../components/PageHeader.vue'
+import VirtualGrid from '../components/VirtualGrid.vue'
+import BookDetail from '../components/BookDetail.vue'
+import CoverPicker from '../components/CoverPicker.vue'
+import GroupDialog from '../components/GroupDialog.vue'
+import JoinGroupDialog from '../components/JoinGroupDialog.vue'
+import ContextMenu from '../components/ContextMenu.vue'
+import type { MenuItem } from '../components/ContextMenu.vue'
+import { baseMenuItems, handleBaseMenuAction } from '../bookMenu'
+import { api, uploadBook } from '../api'
+import {
+  finishImport, libraryTick, loadFacets, loadSettings, saveSettings, scheduleLibraryRefresh, state,
+} from '../store'
+import { host } from '../host'
+import { confirmDialog, toast, toastError } from '../ui'
+import {
+  basename, debounce, isCoverCapable, readDataUrl,
+} from '../utils'
+import type { LibraryItem } from '../types'
+
+const PAGE = 120
+const router = useRouter()
+const route = useRoute()
+
+const FILTER_KEYS = ['all', 'reading', 'unread', 'finished', 'favorite']
+const FORMAT_KEYS = ['all', 'TXT', 'EPUB', 'PDF', 'MOBI', 'AZW3', 'AZW', 'FB2', 'CBZ', 'MD']
+
+function savedShelfQuery(): Record<string, unknown> {
+  try {
+    const raw = state.settings.shelfQueryJson
+    if (!raw) return {}
+    const obj = JSON.parse(raw)
+    return obj && typeof obj === 'object' ? obj as Record<string, unknown> : {}
+  } catch { return {} }
+}
+const restoredQuery = savedShelfQuery()
+function restored(key: string, allowed?: string[]) {
+  const v = restoredQuery[key]
+  return typeof v === 'string' && (!allowed || allowed.includes(v)) ? v : ''
+}
+
+const q = ref(restored('q'))
+const sort = ref(state.settings.sortMode || 'recent')
+const desc = ref(state.settings.sortDesc ?? true)
+const filter = ref(restored('filter', FILTER_KEYS) || 'all')
+const format = ref(restored('format', FORMAT_KEYS) || 'all')
+const author = ref(restored('author'))
+const folder = ref(restored('folder'))
+
+const total = ref(0)
+const items = ref<(LibraryItem | undefined)[]>([])
+const loading = ref(true)
+const gridRef = ref<InstanceType<typeof VirtualGrid> | null>(null)
+const searchRef = ref<any>(null)
+
+const loadedPages = new Set<number>()
+const inflight = new Map<number, Promise<void>>()
+let generation = 0
+let activeSig = ''
+let loadedOnce = false
+
+const importPop = ref(false)
+const filterPop = ref(false)
+const fileInput = ref<HTMLInputElement | null>(null)
+const folderInput = ref<HTMLInputElement | null>(null)
+const coverInput = ref<HTMLInputElement | null>(null)
+const coverTarget = ref<LibraryItem | null>(null)
+const dragOver = ref(false)
+
+const menu = reactive({ show: false, x: 0, y: 0, item: null as LibraryItem | null })
+const detailShow = ref(false)
+const detailItem = ref<LibraryItem | null>(null)
+const pickerShow = ref(false)
+const pickerItem = ref<LibraryItem | null>(null)
+const groupDialogShow = ref(false)
+const groupDialogItem = ref<LibraryItem | null>(null)
+const joinGroupShow = ref(false)
+const joinGroupItem = ref<LibraryItem | null>(null)
+const groupPop = ref(false)
+const groupName = ref('')
+const existingGroups = ref<string[]>([])
+const groupBusy = ref(false)
+
+// ==================== 批量管理 ====================
+const batchMode = ref(false)
+const selectedIds = reactive(new Set<string>())
+const batchBusy = ref(false)
+const selectedCount = computed(() => selectedIds.size)
+const loadedCount = computed(() => items.value.filter(Boolean).length)
+
+function enterBatch() {
+  batchMode.value = true
+  selectedIds.clear()
+}
+
+function exitBatch() {
+  batchMode.value = false
+  selectedIds.clear()
+}
+
+function onToggleSelect(item: LibraryItem) {
+  if (!batchMode.value || item.isGroup) return
+  if (selectedIds.has(item.hash)) selectedIds.delete(item.hash)
+  else selectedIds.add(item.hash)
+}
+
+async function openGroupPop() {
+  groupName.value = ''
+  try { existingGroups.value = await api.listGroups() } catch { existingGroups.value = [] }
+}
+
+async function mergeIntoExisting(name: string) {
+  groupName.value = name
+  await mergeSelected()
+}
+
+async function mergeSelected() {
+  const name = groupName.value.trim()
+  if (!name) { toast('请输入分组名称', 'warning'); return }
+  if (selectedIds.size === 0) { toast('请先选择要合并的书籍', 'warning'); return }
+  groupBusy.value = true
+  try {
+    const r = await api.setGroup([...selectedIds], name)
+    toast(`已把 ${r.count ?? selectedIds.size} 本书合并到「${name}」`)
+    groupPop.value = false
+    exitBatch()
+    reset()
+  } catch (e) { toastError(e) } finally { groupBusy.value = false }
+}
+
+function openGroup(item: LibraryItem) {
+  groupDialogItem.value = item
+  groupDialogShow.value = true
+}
+
+async function ungroup(group: LibraryItem) {
+  const ids = (group.groupItems ?? []).map(b => b.hash)
+  if (!ids.length) return
+  const ok = await confirmDialog({
+    title: '解散分组',
+    content: `「${group.title}」里的 ${ids.length} 本书会重新单独显示在书架上。原文件不受影响。`,
+    positiveText: '解散分组',
+  })
+  if (!ok) return
+  try {
+    await api.setGroup(ids, '')
+    groupDialogShow.value = false
+    reset()
+    toast('已解散分组')
+  } catch (e) { toastError(e) }
+}
+
+async function onReorder(from: number, to: number) {
+  if (from < 0 || to < 0 || from === to) return
+  const arr = items.value.slice()
+  const moved = arr[from]
+  if (!moved || to >= arr.length || !arr[to]) return
+  arr.splice(from, 1)
+  arr.splice(to, 0, moved)
+  items.value = arr
+  const ids = arr.filter(Boolean).map(i => (i as LibraryItem).hash)
+  try {
+    await api.reorder(ids)
+    if (sort.value !== 'manual') { sort.value = 'manual'; return }
+    toast('顺序已保存')
+  } catch (e) { toastError(e); void refreshVisible() }
+}
+
+async function onGroupReorder(ids: string[]) {
+  try {
+    await api.reorder(ids)
+    toast('组内顺序已保存')
+    // 本地同步弹窗里的顺序，避免等待重新拉取
+    if (groupDialogItem.value?.groupItems) {
+      const map = new Map(groupDialogItem.value.groupItems.map(b => [b.hash, b]))
+      groupDialogItem.value = {
+        ...groupDialogItem.value,
+        groupItems: ids.map(id => map.get(id)).filter(Boolean) as LibraryItem[],
+      }
+    }
+    scheduleLibraryRefresh(150)
+  } catch (e) { toastError(e) }
+}
+
+function selectAllLoaded() {
+  const all = items.value.filter(Boolean) as LibraryItem[]
+  if (selectedIds.size === all.length) {
+    selectedIds.clear()
+    return
+  }
+  for (const it of all) selectedIds.add(it.hash)
+}
+
+async function batchDelete() {
+  if (selectedIds.size === 0) { toast('请先选择要移除的书籍', 'warning'); return }
+  const n = selectedIds.size
+  const ok = await confirmDialog({
+    title: '批量移除书籍',
+    content: `确定从书架移除所选 ${n} 本书吗？只移除书架记录与可再生的封面缓存，不会删除原文件。`,
+    positiveText: `移除 ${n} 本`,
+    danger: true,
+  })
+  if (!ok) return
+  batchBusy.value = true
+  try {
+    const res = await api.removeBooks([...selectedIds])
+    toast(`已移除 ${res.count ?? n} 本`)
+    exitBatch()
+    reset()
+  } catch (e) { toastError(e) } finally { batchBusy.value = false }
+}
+
+const facets = computed(() => state.facets)
+const itemWidth = computed(() => state.settings.gridSize || 168)
+
+const sortOptions = [
+  { label: '最近阅读', value: 'recent' },
+  { label: '导入时间', value: 'added' },
+  { label: '书名', value: 'title' },
+  { label: '自定义', value: 'manual' },
+  { label: '文件大小', value: 'size' },
+  { label: '格式', value: 'format' },
+]
+const formatOptions = [
+  { label: '全部格式', value: 'all' },
+  { label: 'TXT', value: 'TXT' },
+  { label: 'EPUB', value: 'EPUB' },
+  { label: 'PDF', value: 'PDF' },
+  { label: 'MOBI', value: 'MOBI' },
+  { label: 'AZW3', value: 'AZW3' },
+  { label: 'AZW', value: 'AZW' },
+  { label: 'FB2', value: 'FB2' },
+  { label: 'CBZ', value: 'CBZ' },
+  { label: 'Markdown', value: 'MD' },
+]
+const statusChips = computed(() => [
+  { key: 'all', label: '全部', count: facets.value?.total ?? 0 },
+  { key: 'reading', label: '在读', count: facets.value?.reading ?? 0 },
+  { key: 'unread', label: '未读', count: facets.value?.unread ?? 0 },
+  { key: 'finished', label: '已读', count: facets.value?.finished ?? 0 },
+  { key: 'favorite', label: '收藏', count: facets.value?.favorites ?? 0 },
+])
+const folderOptions = computed(() => (facets.value?.folders ?? []).map(f => ({
+  label: basename(f.name) + `（${f.count}）`, value: f.name,
+})))
+const hasFilters = computed(() => !!q.value || filter.value !== 'all' || format.value !== 'all' || !!author.value || !!folder.value)
+const subtitle = computed(() => {
+  const f = facets.value
+  if (!f) return `${total.value} 本`
+  return `${total.value} 本 · ${f.reading} 本在读 · ${f.favorites} 本收藏`
+})
+
+function signature() {
+  return [q.value.trim(), sort.value, desc.value ? 1 : 0, filter.value, format.value, author.value, folder.value].join('|')
+}
+
+function params(offset: number, limit: number, needCount = true) {
+  return {
+    offset, limit,
+    count: needCount ? 1 : 0,
+    q: q.value.trim() || undefined,
+    sort: sort.value,
+    desc: desc.value ? 1 : 0,
+    filter: filter.value,
+    format: format.value === 'all' ? undefined : format.value,
+    author: author.value || undefined,
+    folder: folder.value || undefined,
+  }
+}
+
+function resizeItems(n: number) {
+  const old = items.value
+  const arr = new Array(n)
+  const len = Math.min(n, old.length)
+  for (let i = 0; i < len; i++) arr[i] = old[i]
+  items.value = arr
+}
+
+function loadPage(page: number, force = false): Promise<void> {
+  const gen = generation
+  if (!force && loadedPages.has(page)) return Promise.resolve()
+  const running = inflight.get(page)
+  if (running) return running
+
+  const promise = api.libraryPage(params(page * PAGE, PAGE, page === 0))
+    .then((res) => {
+      if (gen !== generation) return
+      if (res.total >= 0) {
+        if (res.total !== total.value) resizeItems(res.total)
+        total.value = res.total
+      }
+      res.items.forEach((it, i) => { items.value[res.offset + i] = it })
+      loadedPages.add(page)
+      if (page === 0) loading.value = false
+    })
+    .catch((e) => {
+      if (gen === generation) {
+        loading.value = false
+        toastError(e)
+      }
+    })
+    .finally(() => {
+      if (gen === generation && inflight.get(page) === promise) inflight.delete(page)
+    })
+  inflight.set(page, promise)
+  return promise
+}
+
+function ensure(start: number, end: number) {
+  if (!total.value && !loading.value) return
+  const p0 = Math.floor(start / PAGE)
+  const p1 = Math.floor(Math.max(start, end - 1) / PAGE)
+  for (let p = p0; p <= p1; p++) void loadPage(p)
+  if (p1 + 1 < Math.ceil(total.value / PAGE)) void loadPage(p1 + 1)
+}
+
+function reset() {
+  generation++
+  activeSig = signature()
+  total.value = 0
+  items.value = []
+  loading.value = true
+  loadedPages.clear()
+  inflight.clear()
+  gridRef.value?.scrollToTop()
+  void loadPage(0, true)
+  void loadFacets()
+}
+
+async function refreshVisible() {
+  const pages = [...loadedPages].sort((a, b) => a - b)
+  if (!pages.length) { reset(); return }
+  for (const p of pages) await loadPage(p, true)
+  void loadFacets()
+}
+
+const resetSoon = debounce(() => reset(), 260)
+
+watch(q, () => resetSoon())
+watch([sort, desc], () => {
+  void saveSettings({ sortMode: sort.value, sortDesc: desc.value })
+  reset()
+})
+watch([filter, format, author, folder], () => reset())
+
+// 筛选/搜索状态持久化，重启后恢复同一书架视图
+function saveShelfQuery() {
+  const payload = JSON.stringify({ q: q.value, filter: filter.value, format: format.value, author: author.value, folder: folder.value })
+  if (payload === state.settings.shelfQueryJson) return
+  void saveSettings({ shelfQueryJson: payload })
+}
+const saveShelfQuerySoon = debounce(saveShelfQuery, 400)
+watch([q, filter, format, author, folder], () => saveShelfQuerySoon())
+
+watch(() => libraryTick.value, () => { if (route.name === 'shelf') void refreshVisible() })
+
+function openItem(item: LibraryItem) {
+  if (item.isGroup) { openGroup(item); return }
+  if (item.missing) {
+    toast('这本书的文件已不存在，可在详情中查看原路径', 'warning')
+    showDetail(item)
+    return
+  }
+  host.openBook(item.hash, {
+    q: q.value.trim() || undefined,
+    sort: sort.value,
+    desc: desc.value,
+    filter: filter.value,
+    format: format.value === 'all' ? undefined : format.value,
+    author: author.value || undefined,
+    folder: folder.value || undefined,
+  })
+}
+
+function showDetail(item: LibraryItem) {
+  detailItem.value = item
+  detailShow.value = true
+}
+
+function openMenu(item: LibraryItem, ev: MouseEvent) {
+  let x = ev?.clientX ?? 0
+  let y = ev?.clientY ?? 0
+  if (!x && !y) {
+    const el = ev?.target as HTMLElement | null
+    const r = el?.getBoundingClientRect()
+    if (r) { x = r.right; y = r.bottom }
+  }
+  menu.item = item
+  menu.x = x
+  menu.y = y
+  menu.show = true
+}
+
+const menuItems = computed<MenuItem[]>(() => {
+  const it = menu.item
+  if (!it) return []
+  if (it.isGroup) return [
+    { key: 'openGroup', label: '查看组内书籍', icon: Layers3 },
+    { key: 'ungroup', label: '解散分组', icon: Trash2, danger: true },
+  ]
+  const base = baseMenuItems(it, 'd1')
+  const pick = (k: string) => base.find(m => m.key === k)!
+  return [
+    pick('open'),
+    pick('detail'),
+    { key: 'joinGroup', label: '加入分组…', icon: Layers3 },
+    pick('fav'),
+    { key: 'rename', label: '重命名', icon: Pencil },
+    { key: 'cover', label: '更换封面', icon: ImagePlus },
+    { key: 'pickCover', label: '选择封面…', icon: Images },
+    pick('reveal'),
+    pick('copy'),
+    pick('d1'),
+    pick('delete'),
+  ]
+})
+
+async function onMenuSelect(key: string) {
+  const it = menu.item
+  if (!it) return
+  try {
+    switch (key) {
+      case 'openGroup': openGroup(it); break
+      case 'ungroup': await ungroup(it); break
+      case 'joinGroup': {
+        joinGroupItem.value = it
+        joinGroupShow.value = true
+        break
+      }
+      case 'rename': showDetail(it); break
+      case 'cover': {
+        coverTarget.value = it
+        coverInput.value?.click()
+        break
+      }
+      case 'pickCover': {
+        pickerItem.value = it
+        pickerShow.value = true
+        break
+      }
+      default:
+        await handleBaseMenuAction(key, it, {
+          open: openItem,
+          detail: showDetail,
+          favChanged: () => { scheduleLibraryRefresh(200); toast(it.favorite ? '已加入收藏' : '已取消收藏') },
+          refresh: () => scheduleLibraryRefresh(0),
+          deleteNote: `确定移除《${it.title}》吗？只移除书架记录与可再生的封面缓存，不会删除原文件。`,
+        })
+        break
+    }
+  } catch (e) { toastError(e) }
+}
+
+function onItemFavorite(item: LibraryItem) {
+  item.favorite = !item.favorite
+  scheduleLibraryRefresh(260)
+}
+
+function onCoverApplied() {
+  scheduleLibraryRefresh(0)
+}
+
+function onDetailChanged() {
+  scheduleLibraryRefresh(120)
+}
+
+function onDeleted() {
+  detailShow.value = false
+  scheduleLibraryRefresh(0)
+}
+
+async function onCoverFile(ev: Event) {
+  const input = ev.target as HTMLInputElement
+  const file = input.files?.[0]
+  input.value = ''
+  if (!file || !coverTarget.value) return
+  try {
+    const dataUrl = await readDataUrl(file)
+    await api.updateBook(coverTarget.value.hash, { coverDataUrl: dataUrl })
+    toast('封面已更换')
+    scheduleLibraryRefresh(120)
+  } catch (e) { toastError(e) }
+  coverTarget.value = null
+}
+
+
+const bookExts = ['.txt', '.epub', '.pdf', '.mobi', '.azw3', '.md', '.markdown']
+function isBookFile(name: string) {
+  const lower = name.toLowerCase()
+  return bookExts.some(e => lower.endsWith(e))
+}
+
+function chooseImportFiles() {
+  importPop.value = false
+  if (host.available) host.importFiles()
+  else fileInput.value?.click()
+}
+
+function chooseImportFolder() {
+  importPop.value = false
+  if (host.available) host.importFolder()
+  else folderInput.value?.click()
+}
+
+function chooseUpload() {
+  importPop.value = false
+  fileInput.value?.click()
+}
+
+function onFilesChosen(ev: Event) {
+  const input = ev.target as HTMLInputElement
+  const files = Array.from(input.files || [])
+  input.value = ''
+  void uploadFiles(files)
+}
+
+function onFolderChosen(ev: Event) {
+  const input = ev.target as HTMLInputElement
+  const files = Array.from(input.files || []).filter(f => isBookFile(f.name))
+  input.value = ''
+  void uploadFiles(files)
+}
+
+async function uploadFiles(files: File[]) {
+  const list = files.filter(f => isBookFile(f.name))
+  if (!list.length) { toast('没有可导入的书籍文件', 'warning'); return }
+  state.importState.active = true
+  state.importState.done = 0
+  state.importState.total = list.length
+  state.importState.current = ''
+  state.importState.result = null
+  let imported = 0
+  let failed = 0
+  for (let i = 0; i < list.length; i++) {
+    const f = list[i]
+    state.importState.current = f.name
+    try {
+      await uploadBook(f, (done, total) => {
+        state.importState.done = i + (total ? done / total : 0)
+      })
+      imported++
+    } catch (e) {
+      failed++
+      console.warn('导入失败', f.name, e)
+    }
+    state.importState.done = i + 1
+  }
+  finishImport({ ok: true, imported, skipped: 0, failed })
+}
+
+function onDrop(ev: DragEvent) {
+  dragOver.value = false
+  const files = Array.from(ev.dataTransfer?.files || [])
+  void uploadFiles(files)
+}
+
+function onDragLeave(ev: DragEvent) {
+  const el = ev.currentTarget as HTMLElement | null
+  if (el && ev.relatedTarget && el.contains(ev.relatedTarget as Node)) return
+  dragOver.value = false
+}
+
+async function openRandom() {
+  if (!total.value) { toast('书架还是空的', 'warning'); return }
+  try {
+    const idx = Math.floor(Math.random() * total.value)
+    const page = Math.floor(idx / PAGE)
+    const res = await api.libraryPage(params(page * PAGE, PAGE))
+    const item = res.items[idx % PAGE] ?? res.items[0]
+    if (item) openItem(item)
+  } catch (e) { toastError(e) }
+}
+
+function clearFilters() {
+  q.value = ''
+  filter.value = 'all'
+  format.value = 'all'
+  author.value = ''
+  folder.value = ''
+}
+
+const onGlobalImport = () => { importPop.value = true }
+
+function onKeyDown(ev: KeyboardEvent) {
+  if (route.name !== 'shelf') return
+  const tag = (document.activeElement?.tagName || '').toLowerCase()
+  const typing = tag === 'input' || tag === 'textarea' || (document.activeElement as HTMLElement)?.isContentEditable
+  if (ev.key === '/' && !typing) {
+    ev.preventDefault()
+    searchRef.value?.focus?.()
+  }
+}
+
+onMounted(() => {
+  if (!loadedOnce) { loadedOnce = true; reset() }
+  window.addEventListener('moonaot-import', onGlobalImport)
+  window.addEventListener('keydown', onKeyDown)
+})
+
+onActivated(() => {
+  exitBatch()
+  if (!loadedOnce) { loadedOnce = true; reset() }
+})
+
+onBeforeUnmount(() => {
+  exitBatch()
+  saveShelfQuery()
+  window.removeEventListener('moonaot-import', onGlobalImport)
+  window.removeEventListener('keydown', onKeyDown)
+})
+
+</script>
+
+<template>
+  <div
+    class="page shelf-page"
+    @dragover.prevent="dragOver = true"
+    @dragleave="onDragLeave"
+    @drop.prevent="onDrop"
+  >
+    <PageHeader title="书架" :subtitle="subtitle">
+      <div class="head-search">
+        <n-input
+          ref="searchRef"
+          v-model:value="q"
+          placeholder="搜索书名、作者…  ( / )"
+          clearable
+          size="medium"
+        >
+          <template #prefix><search :size="15" /></template>
+        </n-input>
+      </div>
+      <div class="seg-control">
+        <n-select v-model:value="sort" :options="sortOptions" size="medium" class="sort-select" />
+        <n-tooltip trigger="hover">
+          <template #trigger>
+            <button class="icon-btn" @click="desc = !desc">
+              <arrow-down v-if="desc" :size="16" />
+              <arrow-up v-else :size="16" />
+            </button>
+          </template>
+          {{ desc ? '降序' : '升序' }}
+        </n-tooltip>
+      </div>
+      <n-popover v-model:show="importPop" trigger="click" placement="bottom-end" :show-arrow="false">
+        <template #trigger>
+          <n-button type="primary" size="medium">
+            <template #icon><plus :size="16" /></template>导入书籍
+          </n-button>
+        </template>
+        <div class="import-menu">
+          <button @click="chooseImportFiles"><upload-cloud :size="16" /><span><b>导入文件</b><small>直接登记原文件位置，不复制</small></span></button>
+          <button @click="chooseImportFolder"><folder-open :size="16" /><span><b>导入文件夹</b><small>递归扫描全部支持的格式</small></span></button>
+          <button @click="chooseUpload"><refresh-cw :size="16" /><span><b>上传副本</b><small>把文件复制到程序数据目录</small></span></button>
+        </div>
+      </n-popover>
+      <n-tooltip trigger="hover">
+        <template #trigger>
+          <button class="icon-btn" @click="openRandom"><dices :size="17" /></button>
+        </template>
+        随机打开一本
+      </n-tooltip>
+      <n-tooltip trigger="hover">
+        <template #trigger>
+          <button
+            class="icon-btn"
+            :class="{ on: batchMode }"
+            @click="batchMode ? exitBatch() : enterBatch()"
+          >
+            <list-checks v-if="!batchMode" :size="17" />
+            <x v-else :size="17" />
+          </button>
+        </template>
+        {{ batchMode ? '退出批量管理' : '批量管理' }}
+      </n-tooltip>
+    </PageHeader>
+
+    <div v-if="batchMode" class="batch-bar">
+      <div class="batch-info">
+        <list-checks :size="15" />
+        <span>已选 <b>{{ selectedCount }}</b> 本</span>
+        <span class="batch-muted">（已加载 {{ loadedCount }} 本）</span>
+      </div>
+      <div class="batch-actions">
+        <n-button size="small" quaternary @click="selectAllLoaded">
+          {{ selectedCount === loadedCount ? '取消全选' : '全选已加载' }}
+        </n-button>
+        <n-button size="small" quaternary @click="selectedIds.clear()">清空选择</n-button>
+        <n-popover v-model:show="groupPop" trigger="click" placement="bottom" :show-arrow="false">
+          <template #trigger>
+            <n-button size="small" quaternary :disabled="selectedCount === 0" @click="openGroupPop">
+              <template #icon><layers-3 :size="14" /></template>合并为一组
+            </n-button>
+          </template>
+          <div class="group-pop">
+            <label>分组名称</label>
+            <n-input
+              v-model:value="groupName"
+              size="small"
+              placeholder="如：命理系列 / 吉米多维奇"
+              @keydown.enter="mergeSelected"
+            />
+            <div v-if="existingGroups.length" class="group-suggest">
+              <span>加入已有分组（点选即加入所选书籍）</span>
+              <button v-for="g in existingGroups" :key="g" @click="mergeIntoExisting(g)">{{ g }}</button>
+            </div>
+            <n-button size="small" type="primary" block :loading="groupBusy" @click="mergeSelected">
+              合并所选 {{ selectedCount }} 本
+            </n-button>
+          </div>
+        </n-popover>
+        <n-button
+          size="small"
+          type="error"
+          :disabled="selectedCount === 0 || batchBusy"
+          :loading="batchBusy"
+          @click="batchDelete"
+        >
+          <template #icon><trash-2 :size="14" /></template>
+          删除所选
+        </n-button>
+      </div>
+    </div>
+
+    <div class="filter-row">
+      <div class="chips">
+        <button
+          v-for="c in statusChips"
+          :key="c.key"
+          class="chip"
+          :class="{ active: filter === c.key }"
+          @click="filter = c.key"
+        >
+          {{ c.label }}<span v-if="c.count" class="chip-count">{{ c.count > 9999 ? '9999+' : c.count }}</span>
+        </button>
+      </div>
+      <div class="filter-right">
+        <n-select v-model:value="format" :options="formatOptions" size="small" class="format-select" />
+        <n-popover v-model:show="filterPop" trigger="click" placement="bottom-end" :show-arrow="false">
+          <template #trigger>
+            <button class="chip ghost" :class="{ active: author || folder }">
+              <sliders-horizontal :size="14" />筛选
+            </button>
+          </template>
+          <div class="filter-pop">
+            <label>文件夹</label>
+            <n-select v-model:value="folder" :options="folderOptions" filterable clearable placeholder="全部文件夹" size="small" />
+            <button v-if="author || folder" class="link-btn" @click="author = ''; folder = ''">清除筛选</button>
+          </div>
+        </n-popover>
+        <button v-if="hasFilters" class="chip ghost" @click="clearFilters"><x :size="13" />清除</button>
+        <n-tooltip trigger="hover">
+          <template #trigger>
+            <button class="icon-btn" title="刷新" @click="refreshVisible"><refresh-cw :size="15" /></button>
+          </template>
+          刷新进度
+        </n-tooltip>
+      </div>
+    </div>
+
+
+    <div class="grid-wrap">
+      <VirtualGrid
+        ref="gridRef"
+        :items="items"
+        :total="total"
+        :loading="loading"
+        :item-width="itemWidth"
+        :ensure="ensure"
+        :selectable="batchMode"
+        :selected-ids="selectedIds"
+        :reorderable="!batchMode && !hasFilters && sort === 'manual'"
+        @open="openItem"
+        @menu="openMenu"
+        @favorite="onItemFavorite"
+        @toggle-select="onToggleSelect"
+        @reorder="onReorder"
+      />
+      <div v-if="!loading && total === 0" class="empty-state">
+        <div class="empty-icon"><library-big :size="46" :stroke-width="1.2" /></div>
+        <h3>{{ hasFilters ? '没有匹配的书籍' : '书架还是空的' }}</h3>
+        <p>{{ hasFilters ? '换个关键词或清除筛选条件试试' : '支持 TXT / EPUB / PDF / MOBI / AZW3 / Markdown，可直接导入文件夹' }}</p>
+        <div class="empty-actions">
+          <n-button v-if="hasFilters" @click="clearFilters">清除筛选</n-button>
+          <template v-else>
+            <n-button type="primary" @click="chooseImportFiles"><template #icon><plus :size="15" /></template>导入文件</n-button>
+            <n-button @click="chooseImportFolder"><template #icon><folder-open :size="15" /></template>导入文件夹</n-button>
+          </template>
+        </div>
+      </div>
+    </div>
+
+    <transition name="fade">
+      <div v-if="dragOver" class="drop-overlay">
+        <upload-cloud :size="42" :stroke-width="1.3" />
+        <strong>松开以导入书籍</strong>
+        <span>Dragged files will be copied into the library</span>
+      </div>
+    </transition>
+
+    <ContextMenu
+      :show="menu.show"
+      :x="menu.x"
+      :y="menu.y"
+      :items="menuItems"
+      @select="onMenuSelect"
+      @close="menu.show = false"
+    />
+
+    <BookDetail
+      v-model:show="detailShow"
+      :item="detailItem"
+      @changed="onDetailChanged"
+      @deleted="onDeleted"
+    />
+
+    <CoverPicker
+      v-model:show="pickerShow"
+      :item="pickerItem"
+      @applied="onCoverApplied"
+    />
+
+    <JoinGroupDialog
+      v-model:show="joinGroupShow"
+      :item="joinGroupItem"
+      @joined="onCoverApplied"
+    />
+
+    <GroupDialog
+      v-model:show="groupDialogShow"
+      :group="groupDialogItem"
+      @open="openItem"
+      @ungroup="ungroup"
+      @reorder="onGroupReorder"
+    />
+
+    <input
+      ref="fileInput"
+      type="file"
+      multiple
+      accept=".txt,.epub,.pdf,.mobi,.azw3,.md,.markdown"
+      hidden
+      @change="onFilesChosen"
+    />
+    <input ref="folderInput" type="file" webkitdirectory multiple hidden @change="onFolderChosen" />
+    <input ref="coverInput" type="file" accept="image/png,image/jpeg,image/webp" hidden @change="onCoverFile" />
+  </div>
+</template>
