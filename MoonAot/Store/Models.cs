@@ -165,7 +165,6 @@ public class WindowState
     public WindowState(int w, int h) { Width = w; Height = h; }
 }
 
-/// <summary>应用自身设置（data/appsettings.json）。</summary>
 /// <summary>应用自身设置（data/appsettings.json）。属性默认值须与前端 store.ts 的 defaultSettings() 保持一致（同步修改两处）。</summary>
 public class AppSettings
 {

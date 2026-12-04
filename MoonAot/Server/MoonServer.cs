@@ -602,6 +602,7 @@ public sealed partial class MoonServer
                     HandleLibraryCompat(ctx, query);
                     return;
 
+                case "ai": HandleAi(ctx, seg, req); return;
                 case "books": HandleBooks(ctx, seg, req); return;
                 case "appsettings": HandleAppSettings(ctx, req); return;
                 case "settings": HandleSettings(ctx, req); return;

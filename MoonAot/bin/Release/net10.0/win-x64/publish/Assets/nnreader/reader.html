@@ -13,4 +13,4 @@ if(document.body){obs.observe(document.body,{childList:true,subtree:true})}else{
 var checkCount=0;var checkTimer=setInterval(function(){if(pinBtnFound||++checkCount>=120){clearInterval(checkTimer);return}setupPinBtn()},500);
 window.addEventListener('beforeunload',sendPinState);
 window.addEventListener('pagehide',sendPinState);
-})();</script></body></html>
+})();</script><script src="/ai-companion.js"></script></body></html>

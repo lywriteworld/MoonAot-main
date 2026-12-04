@@ -8,7 +8,7 @@ namespace MoonAot.Store;
 /// <summary>
 /// SQLite 数据库位置与连接（嵌入式、单文件、NativeAOT 已实测）。
 /// 数据目录固定在 exe 同级 data\；若该目录不可写则回退到 %LOCALAPPDATA%\MoonAot\PortableData。
-///   data\moonaot.db   书库/笔记/设置/播放进度/播放列表/歌词缓存
+///   data\moonaot.db   书库/笔记/设置/播放进度/播放列表/歌词缓存/AI 伴读状态（ai_kv）
 ///   data\covers       提取/自定义封面
 ///   data\thumbs       书架缩略图缓存
 ///   data\library      网页导入的书籍副本
@@ -342,6 +342,18 @@ CREATE TABLE IF NOT EXISTS daily_reading (
 
 
 
+
+-- AI 伴读统一 KV 存储：scope 区分实体（config/state/explain/chat/usage/booktext/...），
+-- value 为 JSON 字符串；WAL + 即时写保证崩溃后可恢复（对应 F-01/F-03/F-04）。
+CREATE TABLE IF NOT EXISTS ai_kv (
+    scope TEXT NOT NULL,
+    key TEXT NOT NULL,
+    value TEXT NOT NULL DEFAULT '',
+    updated_at INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (scope, key)
+);
+CREATE INDEX IF NOT EXISTS ix_ai_kv_scope ON ai_kv(scope);
+CREATE INDEX IF NOT EXISTS ix_ai_kv_updated ON ai_kv(updated_at DESC);
 
 CREATE TABLE IF NOT EXISTS meta (
     key TEXT PRIMARY KEY,
